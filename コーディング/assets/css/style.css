@@ -1,0 +1,1500 @@
+@charset "UTF-8";
+
+/** -----------------------------------------------
+  共通
+------------------------------------------------**/
+body {
+	/*下記のCSSはご自身のデザインに合わせて書き換えてください。*/
+	font-size: 16px;
+	line-height: 1.6;
+	color: #333;
+	background-color: #fff;
+	font-family: "Zen Maru Gothic", "Noto Sans JP", "Lato", "Yu Gothic", "游ゴシック", "YuGothic", "游ゴシック体", "Osaka", "Verdana", "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", "Meiryo", "ＭＳ Ｐゴシック", "MS PGothic", sans-serif;
+	font-weight: 500;
+}
+
+.about,
+.business,
+.workstyle,
+.team,
+.job {
+	/* 各ブロックの上下に120pxの内側余白をつける */
+	padding-top: 120px;
+	padding-bottom: 120px;
+}
+
+/* h2共通 */
+.section-inner {
+	max-width: 1680px;
+	margin: 0 auto;
+	padding-left: 120px;
+	padding-right: 120px;
+	box-sizing: border-box;
+}
+
+.section_title {
+	/* 文字のサイズを指定 */
+	font-size: 40px;
+	/* 文字間を指定 */
+	letter-spacing: 0.01em;
+	/* 文字を真ん中に置く */
+	text-align: center;
+	/* 文字の色 */
+	color: #2E3136;
+}
+
+
+
+/** -----------------------------------------------
+  PC :  画面の横幅が641px以上
+------------------------------------------------**/
+
+.footer {
+	padding: 56px;
+}
+
+.header {
+	background-color: #FAF8F5;
+	height: 100px;
+	/* スクロールしても上に残す */
+	position: sticky;
+	top: 0;
+	z-index: 20;
+}
+
+/* ===== ヘッダー ===== */
+.header-inner {
+	display: flex;
+	align-items: center;
+	height: 100%;
+	padding: 0 26px;
+	box-sizing: border-box;
+}
+
+/* TSUTSUMUロゴ */
+.logo {
+	display: flex;
+	align-items: center;
+	gap: 24px;
+	text-decoration: none;
+	color: #2E3136;
+}
+
+.logo-mark {
+	display: block;
+	height: 28px;
+	width: auto;
+}
+
+/* 中途採用サイトの文字 */
+.logo-sub {
+	font-size: 16px;
+	font-weight: bold;
+}
+
+.header-nav {
+	margin-left: auto;
+	margin-right: 48px;
+	display: flex;
+	gap: 24px;
+	font-size: 20px;
+	font-weight: bold;
+}
+
+.header-nav a {
+	color: #2E3136;
+	text-decoration: none;
+}
+
+.header-nav a:hover {
+	opacity: 0.65;
+}
+
+/* エントリーボタン */
+.header-entry {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 176px;
+	height: 54px;
+	border-radius: 999px;
+	background-color: #5994D4;
+	color: #FAF8F5;
+	font-family: 'Noto Sans JP', sans-serif;
+	font-size: 20px;
+	font-weight: bold;
+	text-decoration: none;
+	transition: 0.25s ease;
+}
+
+/* ホバー時 */
+.header-entry:hover {
+	background-color: #4A82C2;
+	transform: translateY(-3px);
+	box-shadow: 0 8px 18px rgba(74, 130, 194, 0.35);
+}
+
+/* スマホ用のメニューボタンとメニュー（PCでは隠しておく） */
+.hamburger {
+	display: none;
+}
+
+.sp-menu {
+	display: none;
+}
+
+/* スマホ用の右のエントリーボタン（PCでは隠しておく） */
+.side-entry {
+	display: none;
+}
+
+/* メインビジュアル */
+.mainvisual {
+	/* 横幅を画面いっぱいに広げる */
+	width: 100%;
+	height: auto;
+	aspect-ratio: 1440 / 765;
+
+	/* 背景画像を配置 */
+	background-image: url(../images/Gemini_Generated_Image_jx7do2jx7do2jx7d\ 1.jpg);
+
+	/* 背景画像が常に縦横比を維持したまま前面を覆うようにサイズ */
+	background-size: cover;
+
+	background-position: center;
+
+	/* 背景画像が繰り返さないように指定 */
+	background-repeat: no-repeat;
+
+}
+
+.mainvisual-container {
+	display: flex;
+	align-items: flex-end;
+	width: 100%;
+	height: 100%;
+	box-sizing: border-box;
+	padding: 80px;
+}
+
+.catchcopy {
+	font-size: 43px;
+	font-weight: bold;
+	line-height: 1.2;
+	letter-spacing: normal;
+
+}
+
+.catchcopy>span {
+	display: inline-block;
+	background-color: rgba(250, 248, 245, 0.90);
+	color: #2E3136;
+	padding: 3px 10px;
+	border-radius: 10px;
+	margin-bottom: 8px;
+}
+
+.catchcopy>span:last-child {
+	margin-bottom: 0;
+}
+
+/* 「私たち」のアクセントカラー */
+.catchcopy .accent {
+	color: #E88D4F;
+}
+
+/* 私たちについて */
+.about {
+	background-color: #FAF8F5;
+}
+
+/* 赤ちゃんの写真と補足文章 */
+.col-2.about {
+	/* 写真を横並びにする */
+	display: flex;
+	/* 上の外側余白80px */
+	margin-top: 80px;
+	/* flexで横並びにした要素を上下中央揃えに配置 */
+	align-items: flex-start;
+	gap: 30px;
+	justify-content: center;
+	padding-top: 0;
+	padding-bottom: 0;
+}
+
+/*赤ちゃんの写真  */
+.item.img-wrap {
+	width: 584px;
+	height: 480px;
+	/* 横並びのときに勝手に縮まないようにする */
+	flex-shrink: 0;
+	/* 写真の角と影をつける */
+	border-radius: 30px;
+	overflow: hidden;
+	box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.item.img-wrap img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+/* 補足文章 */
+.item.text-wrap {
+	flex: 0 0 594px;
+}
+
+.small {
+	font-family: 'Zen Maru Gothic', sans-serif;
+	font-size: 25px;
+	font-weight: 500;
+	color: #2E3136;
+	/* 下側に外側の余白をあける */
+	margin-bottom: 24px;
+}
+
+.first.message {
+	font-family: 'Noto Sans JP', sans-serif;
+	font-size: 18px;
+	font-weight: 500;
+	color: #2E3136;
+	line-height: 2.2;
+	/* 下側に外側の余白をあける */
+	margin-bottom: 15px;
+}
+
+.second.message {
+	font-family: 'Zen Maru Gothic', sans-serif;
+	font-size: 20px;
+	font-weight: 500;
+	color: #2E3136;
+	/* オレンジの下線 */
+	background: linear-gradient(transparent 70%, rgba(232, 141, 79, 0.35) 70%);
+	/* 下線の横幅と高さ */
+	background-size: 465px 100%;
+	background-repeat: no-repeat;
+	margin-bottom: 64px;
+
+}
+
+.first.more.link {
+	display: inline-flex;
+	flex-direction: column;
+	align-items: flex-start;
+	/* もっと見ると矢印のすき間 */
+	gap: 8px;
+	/* もっと見るの色、太さ設定 */
+	color: #2E3136;
+	font-family: 'Zen Maru Gothic', sans-serif;
+	font-size: 17px;
+	font-weight: bold;
+	text-decoration: none;
+	/* ホバー時の動き  */
+	transition: opacity 0.25s ease;
+}
+
+/* 横棒（矢印の軸） */
+.first.more.link.arrow {
+	/* 先端（::after）を置く基準にする */
+	position: relative;
+	/* もっと見るに合わせて調整 */
+	display: block;
+	width: 115px;
+	/* 横棒の太さ  */
+	height: 1px;
+	/* .first.more.linkの文字色と同じにする */
+	background-color: currentColor;
+	/* ホバー時の動き  */
+	transition: transform 0.25s ease;
+}
+
+/* メンバー紹介の「インタビュー記事を見る」の矢印だけ長くする */
+.team .first.more.link.arrow {
+	width: 241px;
+}
+
+/* 矢印の先端 */
+.first.more.link.arrow::after {
+	content: "";
+	/* 横棒の右端にそろえる */
+	position: absolute;
+	right: 0;
+	/* 1pxの線に対して中央に合うよう微調整 */
+	top: -3px;
+	/* 矢印の先端の調整 */
+	width: 7px;
+	height: 7px;
+	border-top: 1px solid currentColor;
+	border-right: 1px solid currentColor;
+	transform: rotate(45deg);
+}
+
+/* ホバー時 */
+.first.more.link:hover {
+	opacity: 0.7;
+
+}
+
+.first.more.link:hover .first.more.link.arrow {
+	transform: translateX(6px);
+}
+
+/* 事業について */
+.business {
+	background-color: #FDFAE3;
+	/* あしらいがはみ出しても横スクロールを出さない */
+	overflow-x: clip;
+
+}
+
+.business.first.message {
+	font-family: 'Noto Sans JP', sans-serif;
+	font-size: 25px;
+	letter-spacing: 0.01em;
+	text-align: center;
+	color: #2E3136;
+	padding-top: 0;
+	padding-bottom: 0;
+	margin-top: 80px;
+	margin-bottom: 0;
+}
+
+/* ===== 事業について（3つの事業） ===== */
+.col-2.business {
+	padding: 0;
+}
+
+.biz-list {
+	margin-top: 80px;
+	display: flex;
+	flex-direction: column;
+	gap: 56px;
+}
+
+.biz-item {
+	display: flex;
+	align-items: center;
+	gap: 40px;
+	max-width: 907px;
+	width: 100%;
+	margin: 0 auto;
+}
+
+/* 2つめは写真と文章の左右を反対にする */
+.biz-item.reverse {
+	flex-direction: row-reverse;
+}
+
+.biz-figure {
+	position: relative;
+	width: 435px;
+	flex-shrink: 0;
+}
+
+/* 事業写真 */
+.biz-photo {
+	width: 100%;
+	aspect-ratio: 1 / 1;
+	border-radius: 50%;
+	object-fit: cover;
+	display: block;
+}
+
+/* 写真のまわりに配置するあしらい */
+.biz-icon {
+	position: absolute;
+	pointer-events: none;
+}
+
+/* ベビー用品のあしらい */
+.biz-icon.toy {
+	width: 44%;
+	left: -38%;
+	bottom: 8%;
+}
+
+/* カメラのあしらい */
+.biz-icon.camera {
+	width: 50%;
+	left: 88%;
+	bottom: 3%;
+}
+
+/* コミュニティのあしらい */
+.biz-icon.family {
+	width: 44%;
+	left: -35%;
+	bottom: -3%;
+}
+
+/* 事業のテキストまとめ */
+.biz-body {
+	flex: 1;
+}
+
+/* 数字と事業テキストの調整 */
+.biz-head {
+	display: flex;
+	align-items: baseline;
+	gap: 32px;
+}
+
+/* 数字 */
+.biz-num {
+	font-family: 'Lato', sans-serif;
+	font-size: 50px;
+	font-weight: bold;
+	line-height: 1;
+	letter-spacing: 0.01em;
+	color: #E88D4F;
+}
+
+/* 事業の種類 */
+.biz-title {
+	font-size: 30px;
+	font-weight: bold;
+	letter-spacing: 0.01em;
+	color: #2E3136;
+}
+
+/* 事業の補足文章 */
+.biz-desc {
+	margin-top: 24px;
+	font-family: 'Noto Sans JP', sans-serif;
+	font-size: 18px;
+	font-weight: 500;
+	line-height: 2.2;
+	letter-spacing: 0.015em;
+	color: #2E3136;
+}
+
+/* もっと見るリンクを真ん中に置く箱 */
+.more-wrap {
+	text-align: center;
+	margin-top: 88px;
+}
+
+/* ===== 働く環境 ===== */
+.workstyle {
+	background-color: #FAF8F5;
+}
+
+.workstyle.first.message,
+.team.first.message,
+.job.first.message {
+	font-family: 'Noto Sans JP', sans-serif;
+	font-size: 25px;
+	letter-spacing: 0.01em;
+	text-align: center;
+	color: #2E3136;
+	padding-top: 0;
+	padding-bottom: 0;
+	margin-top: 48px;
+	margin-bottom: 0;
+}
+
+/* 働く環境のまとまり */
+.workstyle-list {
+	margin-top: 80px;
+	display: flex;
+	justify-content: center;
+	gap: 80px;
+}
+
+/* 各種アイコン */
+.workstyle-item {
+	width: 250px;
+	text-align: center;
+}
+
+.workstyle-item img {
+	width: 100%;
+	display: block;
+}
+
+/* 各種アイコン補足文章 */
+.workstyle-item p {
+	margin-top: 40px;
+	font-size: 25px;
+	font-weight: bold;
+	color: #2E3136;
+}
+
+/* ===== メンバー紹介 ===== */
+.team {
+	background-color: #FDFAE3;
+}
+
+.member-list {
+	margin-top: 80px;
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 72px 106px;
+	margin-bottom: 88px;
+}
+
+.member-card {
+	display: block;
+	/* リンクの下線を消す */
+	text-decoration: none;
+	/* 文字を青くしない（今の色のまま） */
+	color: inherit;
+	background-color: #FFFFFF;
+	border-radius: 30px;
+	padding: 30px;
+	box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.25);
+	cursor: pointer;
+	/* 変化をなめらかにする */
+	transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* カードにカーソルを合わせた時の動き */
+.member-card:hover {
+	/* ふわっと6px上に浮く */
+	transform: translateY(-6px);
+	/* 影を少し濃く */
+	box-shadow: 0 18px 34px rgba(96, 84, 60, 0.18);
+}
+
+/* ホバー中は矢印をオレンジに */
+.member-card:hover .member-arrow {
+	background-color: #E88D4F;
+}
+
+.member-card:hover .member-arrow::after {
+	border-color: #E8874A;
+}
+
+
+.member-photo {
+	position: relative;
+	border-radius: 10px;
+	overflow: hidden;
+}
+
+/* 各メンバーの写真 */
+.member-photo img {
+	width: 100%;
+	height: 278px;
+	object-fit: cover;
+	display: block;
+}
+
+/* 写真の左上にのせる、オレンジの職種*/
+.member-tag {
+	position: absolute;
+	top: 0;
+	left: 0;
+	/* 文字に合わせて幅を変える */
+	display: inline-flex;
+	align-items: center;
+	height: 38px;
+	padding: 0 20px;
+	background-color: #E88D4F;
+	color: #FFFFFF;
+	font-family: 'Noto Sans JP', sans-serif;
+	font-size: 18px;
+	font-weight: bold;
+}
+
+/* インタビューの引用文 */
+.member-quote {
+	margin-top: 18px;
+	font-size: 22px;
+	font-weight: 500;
+	line-height: 1.55;
+	letter-spacing: 0.01em;
+	color: #2E3136;
+
+}
+
+/* 各メンバーの職種 */
+.member-role {
+	margin-top: 10px;
+	font-family: 'Noto Sans JP', sans-serif;
+	font-size: 20px;
+	font-weight: 500;
+	letter-spacing: 0.005em;
+	color: #2E3136;
+}
+
+/* 各メンバーの名前 */
+.member-name {
+	margin-top: 10px;
+	display: flex;
+	align-items: center;
+	gap: 24px;
+	font-family: 'Noto Sans JP', sans-serif;
+	font-size: 18px;
+	letter-spacing: 0.005em;
+	color: #2E3136;
+}
+
+/* 名前の横の矢印（線と、先端の三角） */
+.member-arrow {
+	position: relative;
+	display: inline-block;
+	width: 70px;
+	height: 1px;
+	background-color: #2E3136;
+}
+
+.member-arrow::after {
+	content: "";
+	position: absolute;
+	right: 0;
+	top: -3px;
+	width: 7px;
+	height: 7px;
+	border-top: 1px solid #2E3136;
+	border-right: 1px solid #2E3136;
+	transform: rotate(45deg);
+}
+
+/* ===== 募集職種 ===== */
+.job {
+	background-color: #FAF8F5;
+}
+
+.job-list {
+	margin-top: 80px;
+	margin-bottom: 88px;
+	margin-left: auto;
+	margin-right: auto;
+	max-width: 1000px;
+	display: flex;
+	/* アイコンを折り返す  */
+	flex-wrap: wrap;
+	/* 並びを中央にする */
+	justify-content: center;
+	gap: 72px 80px;
+}
+
+.job-item {
+	width: 216px;
+	text-align: center;
+	display: block;
+	/* 下線を消す */
+	text-decoration: none;
+	color: inherit;
+}
+
+.job-item img {
+	width: 216px;
+	height: 216px;
+	object-fit: contain;
+	display: block;
+	margin: 0 auto;
+	transition: transform 0.25s ease;
+}
+
+.job-item:hover img {
+	transform: scale(1.06);
+}
+
+.job-name {
+	margin-top: 24px;
+	/* 横一列に並べる */
+	display: inline-flex;
+	align-items: center;
+	gap: 16px;
+	font-size: 25px;
+	font-weight: bold;
+	color: #2E3136;
+	/* 文字を1行に収める */
+	white-space: nowrap;
+}
+
+/* 職種名の右の三角 */
+.job-name::after {
+	content: "";
+	display: block;
+	width: 14px;
+	height: 18px;
+	/* 三角の文字を埋め込む */
+	background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 11'%3E%3Cpath d='M0.8 0.8 L8.2 5.5 L0.8 10.2 Z' fill='none' stroke='%232E3136' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat center / contain;
+}
+
+/* 職種アイコンにカーソルを合わせたとき、三角をオレンジにする */
+.job-item:hover .job-name::after {
+	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 11'%3E%3Cpath d='M0.8 0.8 L8.2 5.5 L0.8 10.2 Z' fill='none' stroke='%23E88D4F' stroke-width='1.5'/%3E%3C/svg%3E");
+}
+
+
+/* ===== 最後のエントリー（背景は写真） ===== */
+.entry {
+	position: relative;
+	background-image: url(../images/親子の画像.jpeg);
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	min-height: 646px;
+	display: flex;
+	align-items: flex-end;
+	justify-content: center;
+	padding: 60px 24px 28px;
+	box-sizing: border-box;
+}
+
+.entry-inner {
+	text-align: center;
+}
+
+/* キャッチコピー */
+.entry-copy {
+	font-size: 45px;
+	font-weight: bold;
+	line-height: 1.15;
+	color: #2E3136;
+}
+
+/* キャッチコピーの座布団 */
+.entry-copy>span {
+	display: block;
+	width: fit-content;
+	margin: 6px auto 10px;
+	background-color: rgba(250, 248, 245, 0.9);
+	padding: 2px 20px;
+	border-radius: 10px;
+}
+
+/* 「一緒に」のアクセントカラー */
+.entry-copy .accent {
+	color: #E88D4F;
+}
+
+/* スマホ用の3行は、パソコンでは出さない */
+.entry-copy>.entry-sp {
+	display: none;
+}
+
+/* エントリーボタン */
+.entry-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 14px;
+	margin-top: 8px;
+	width: 423px;
+	height: 92px;
+	border-radius: 999px;
+	background-color: #5994D4;
+	color: #FAF8F5;
+	font-family: 'Noto Sans JP', sans-serif;
+	font-size: 40px;
+	font-weight: bold;
+	letter-spacing: 0.1em;
+	text-decoration: none;
+	transition: 0.25s ease;
+}
+
+/* エントリーボタンがホバーした時 */
+.entry-btn:hover {
+	background-color: #4A82C2;
+	transform: translateY(-3px);
+	box-shadow: 0 8px 18px rgba(74, 130, 194, 0.35);
+}
+
+/* ボタンの右の「＞」 */
+.entry-btn .entry-arrow {
+	display: inline-block;
+	width: 18px;
+	height: 18px;
+	border-top: 5px solid #FAF8F5;
+	border-right: 5px solid #FAF8F5;
+	transform: rotate(45deg);
+}
+
+/* ===== フッター ===== */
+.footer {
+	background-color: #FDFAE3;
+	text-align: center;
+}
+
+/* フッターのTSUTSUMUロゴ */
+.footer-logo {
+	display: block;
+	height: 28px;
+	width: auto;
+	margin: 0 auto;
+}
+
+/* フッターのナビ */
+.footer-nav {
+	display: flex;
+	justify-content: center;
+	gap: 56px;
+	margin-top: 32px;
+	font-family: 'Noto Sans JP', sans-serif;
+	font-size: 20px;
+	font-weight: 500;
+}
+
+.footer-nav a {
+	color: #2E3136;
+	text-decoration: none;
+}
+
+/* ホバー時 */
+.footer-nav a:hover {
+	opacity: 0.65;
+}
+
+.copyright {
+	margin-top: 32px;
+	font-family: 'Noto Sans JP', sans-serif;
+	font-size: 20px;
+	color: #2E3136;
+}
+
+/** -----------------------------------------------
+  Smartphone :  画面の横幅が640pxまで
+------------------------------------------------**/
+/* スマホだけで使う改行（パソコンでは見えない） */
+.sp-br {
+	display: none;
+}
+
+@media screen and (max-width: 640px) {
+
+	/* 共通 */
+	.section-inner {
+		padding-left: 24px;
+		padding-right: 24px;
+	}
+
+	.about,
+	.business,
+	.workstyle,
+	.team,
+	.job {
+		padding-top: 72px;
+		padding-bottom: 72px;
+	}
+
+	/* h2共通  */
+	.section_title {
+		font-size: 26px;
+		font-weight: bold;
+	}
+
+	/* ===== ヘッダー ===== */
+	.header {
+		height: 70px;
+	}
+
+	.header-inner {
+		padding: 24px 24px;
+	}
+
+	/* TSUTSUMUロゴ */
+	.logo-mark {
+		height: 17px;
+	}
+
+	/* 中途採用サイトの文字 */
+	.logo-sub {
+		font-size: 12px;
+		font-weight: bold;
+	}
+
+	/* ロゴと「中途採用サイト」の間隔を8pxにする */
+	.logo {
+		gap: 8px;
+	}
+
+	/* PC版のメニューとエントリーボタンを隠す */
+	.header-nav,
+	.header-entry {
+		display: none;
+	}
+
+	/* ハンバーガーボタン（3本線）を表示 */
+	.hamburger {
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		margin-left: auto;
+		width: 32px;
+		height: 20px;
+		padding: 0;
+		border: none;
+		background: none;
+		cursor: pointer;
+	}
+
+	.hamburger span {
+		display: block;
+		width: 100%;
+		height: 2.4px;
+		background-color: #2E3136;
+		border-radius: 2px;
+	}
+
+	/* スマホ用のメニュー */
+	.sp-menu {
+		display: none;
+		position: fixed;
+		top: 0;
+		right: 0;
+		width: 78vw;
+		max-width: 320px;
+		height: 100vh;
+		background-color: #FAF8F5;
+		padding: 96px 32px 32px;
+		box-sizing: border-box;
+		z-index: 30;
+		box-shadow: -8px 0 30px rgba(0, 0, 0, 0.12);
+	}
+
+	/* メニューの中 */
+	.sp-menu a {
+		display: block;
+		padding: 16px 0;
+		font-size: 18px;
+		font-weight: bold;
+		color: #2E3136;
+		text-decoration: none;
+	}
+
+	.menu-open .sp-menu {
+		display: block;
+	}
+
+	.menu-open {
+		overflow: hidden;
+	}
+
+	/* ===== メインビジュアル ===== */
+	.mainvisual {
+		max-width: 100%;
+		height: auto;
+		aspect-ratio: 375 / 580;
+		background-image: url(../images/hataraku-tate.jpeg);
+		background-position: center;
+	}
+
+	.mainvisual-container {
+		padding: 380px 24px 20px;
+	}
+
+
+	/* スマホのキャッチコピー：2行にして、1行ずつ1つの帯にする */
+	.catchcopy br:nth-of-type(1),
+	.catchcopy br:nth-of-type(3) {
+		font-size: 0;
+		line-height: 1.9;
+		display: none;
+	}
+
+	.message br {
+		display: none;
+	}
+
+	/* スマホのキャッチコピー：2行の帯（座布団）にする */
+	.catchcopy {
+		font-size: 0;
+		line-height: 1.9;
+		white-space: nowrap;
+	}
+
+	.catchcopy br:nth-of-type(1),
+	.catchcopy br:nth-of-type(3) {
+		display: none;
+	}
+
+	.catchcopy>span {
+		display: inline;
+		font-size: 28px;
+		padding: 4px 0;
+		background-color: rgba(250, 248, 245, 0.9);
+		border-radius: 0;
+	}
+
+	.catchcopy>span:first-child,
+	.catchcopy>span:nth-of-type(3) {
+		padding-left: 9px;
+		border-radius: 10px 0 0 10px;
+	}
+
+	.catchcopy>span:nth-of-type(2),
+	.catchcopy>span:last-child {
+		padding-right: 9px;
+		border-radius: 0 10px 10px 0;
+	}
+
+	/* ===== 私たちについて ===== */
+	.col-2.about {
+		flex-direction: column;
+		align-items: stretch;
+		gap: 0;
+		margin-top: 32px;
+	}
+
+	/* 赤ちゃんの写真 */
+	.item.img-wrap {
+		width: 100%;
+		height: 281px;
+		border-radius: 30px;
+		margin-bottom: 24px;
+	}
+
+	.item.text-wrap {
+		display: contents;
+	}
+
+	.small {
+		/* order: -1 で写真より前（上）に出す */
+		order: -1;
+		font-size: 18px;
+		font-weight: 500;
+		text-align: center;
+		margin: 0 0 32px;
+	}
+
+	.first.message {
+		font-family: 'Noto Sans JP', sans-serif;
+		font-size: 16px;
+		font-weight: 500;
+		line-height: 2;
+		margin-bottom: 22px;
+	}
+
+	.second.message {
+		font-size: 18px;
+		font-weight: 500;
+		letter-spacing: 0.05em;
+		background: none;
+		margin-bottom: 48px;
+	}
+
+	/* オレンジの下線を文字の長さに合わせて、行ごとに引く */
+	.second.message>span {
+		background: linear-gradient(transparent 70%, rgba(232, 141, 79, 0.35) 70%);
+		-webkit-box-decoration-break: clone;
+		box-decoration-break: clone;
+	}
+
+	/* スマホでは改行を消して自然に折り返す */
+	.about .first.message br {
+		display: none;
+	}
+
+	/* また、…から改行する */
+	.about .first.message br:nth-of-type(2) {
+		display: inline;
+	}
+
+	/* 「もっと見る」と矢印を中央に */
+	.about .first.more.link {
+		align-items: center;
+	}
+
+	/* ===== 事業について ===== */
+	.business.first.message {
+		font-size: 16px;
+		font-weight: 500;
+		letter-spacing: 0.05em;
+		line-height: 1.9;
+		margin-top: 32px;
+	}
+
+	/* スマホでは sp-br のところで改行する */
+	.business .sp-br {
+		display: inline;
+	}
+
+	.biz-list {
+		margin-top: 32px;
+		gap: 32px;
+	}
+
+	.biz-item,
+	.biz-item.reverse {
+		flex-direction: column;
+		gap: 32px;
+	}
+
+	.biz-figure {
+		width: 62%;
+		max-width: 240px;
+		margin: 0 auto;
+	}
+
+	/* あしらい */
+	.biz-icon.toy {
+		width: 35%;
+		left: -26%;
+		bottom: -5%;
+		transform: none;
+	}
+
+	.biz-icon.camera {
+		width: 37%;
+		left: -30%;
+		bottom: -8%;
+		transform: none;
+	}
+
+	.biz-icon.family {
+		width: 37%;
+		left: -30%;
+		bottom: -5%;
+		transform: none;
+	}
+
+	/* 数字と事業テキストの間 */
+	.biz-head {
+		gap: 16px;
+	}
+
+	.biz-num {
+		font-family: "Lato", sans-serif;
+		font-size: 30px;
+		font-weight: bold;
+		letter-spacing: 0.1em;
+	}
+
+	.biz-title {
+		font-size: 20px;
+		font-weight: bold;
+		letter-spacing: 0.1em;
+	}
+
+	.biz-desc {
+		font-family: 'Noto Sans JP', sans-serif;
+		font-size: 16px;
+		font-weight: 500;
+		letter-spacing: 0.03em;
+		line-height: 1.8;
+		margin-top: 8px;
+	}
+
+	/* スマホではPC版の改行を消す */
+	.biz-desc br {
+		display: none;
+	}
+
+	/* スマホでは「もっと見る」と上の文章の間を48pxに */
+	.more-wrap {
+		margin-top: 48px;
+	}
+
+	/* メンバー紹介の「インタビュー記事を見る」（スマホ） */
+	.team .first.more.link {
+		font-size: 15px;
+		letter-spacing: 0.1em;
+	}
+
+	.team .first.more.link.arrow {
+		width: 198px;
+	}
+
+	/* スマホの「もっと見る」の文字サイズ */
+	.first.more.link {
+		font-size: 15px;
+		letter-spacing: 0.1em;
+	}
+
+	/* スマホの矢印の横棒 */
+	.first.more.link.arrow {
+		width: 92px;
+	}
+
+
+
+	/* ===== 働く環境 ===== */
+	.workstyle.first.message {
+		font-size: 16px;
+		font-weight: 500;
+		letter-spacing: 0.05em;
+		line-height: 1.9;
+		margin-top: 32px;
+	}
+
+	/* スマホでは、働く環境の文章の<br>をすべて使う */
+	.workstyle.first.message br {
+		display: inline;
+	}
+
+	.workstyle-list {
+		flex-direction: column;
+		align-items: center;
+		gap: 32px;
+		margin-top: 32px;
+	}
+
+	.workstyle-item {
+		width: 100%;
+	}
+
+	.workstyle-item img {
+		width: 62%;
+		max-width: 230px;
+		margin: 0 auto;
+	}
+
+	.workstyle-item p {
+		margin-top: 24px;
+		font-size: 15px;
+		font-weight: bold;
+	}
+
+	/* ===== メンバー紹介 ===== */
+	.team.first.message {
+		font-size: 16px;
+		font-weight: 500;
+		letter-spacing: 0.05em;
+		line-height: 1.9;
+		margin-top: 32px;
+	}
+
+	/* スマホでは、メンバー紹介の「sp-br」で改行する */
+	.team .sp-br {
+		display: inline;
+	}
+
+	/* 左右の矢印で1枚ずつ送るカルーセル */
+	.member-carousel {
+		position: relative;
+		margin-left: -24px;
+		margin-right: -24px;
+	}
+
+	/* メンバー紹介：slickのカルーセル */
+	.member-list {
+		display: block;
+		margin-top: 32px;
+		margin-bottom: 32px;
+	}
+
+	.member-slide {
+		padding: 0 10px;
+	}
+
+	.member-list .slick-list {
+		padding-bottom: 16px !important;
+	}
+
+	.member-card {
+		padding: 20px;
+	}
+
+	/* 矢印を丸いボタンにする（slickが作る .slick-prev / .slick-next に指定） */
+	.member-list .slick-prev,
+	.member-list .slick-next {
+		position: absolute;
+		top: 50%;
+		transform: translateY(-50%);
+		width: 34px;
+		height: 34px;
+		border-radius: 50%;
+		background: #fff;
+		border: 1px solid #2E3136;
+		padding: 0;
+		z-index: 2;
+		font-size: 0;
+		color: transparent;
+		cursor: pointer;
+	}
+
+	.member-list .slick-prev {
+		left: 20px;
+	}
+
+	.member-list .slick-next {
+		right: 20px;
+	}
+
+	.member-list .slick-prev::before,
+	.member-list .slick-next::before {
+		content: "";
+		display: block;
+		width: 7px;
+		height: 7px;
+		margin: 0 auto;
+		border-top: 1.5px solid #2E3136;
+		border-right: 1.5px solid #2E3136;
+	}
+
+	.member-list .slick-prev::before {
+		transform: rotate(-135deg);
+	}
+
+	.member-list .slick-next::before {
+		transform: rotate(45deg);
+	}
+
+	.member-photo img {
+		height: 190px;
+		object-position: 0% 0%;
+	}
+
+	.member-tag {
+		min-width: 70px;
+		height: 26px;
+		font-size: 13px;
+		padding: 0 8px;
+	}
+
+	.member-quote {
+		font-size: 15px;
+		line-height: 1.7;
+		margin-top: 16px;
+	}
+
+	.member-role {
+		font-size: 13px;
+		margin-top: 12px;
+	}
+
+	.member-name {
+		font-size: 13px;
+		margin-top: 10px;
+		gap: 10px;
+	}
+
+	.member-arrow {
+		width: 44px;
+	}
+
+
+
+	/* ===== 募集職種 ===== */
+	.job.first.message {
+		font-size: 16px;
+		font-weight: 500;
+		letter-spacing: 0.05em;
+		line-height: 1.9;
+		margin-top: 32px;
+	}
+
+	/* スマホでは、募集職種の「sp-br」で改行する */
+	.job.first.message .sp-br {
+		display: inline;
+	}
+
+	.job-list {
+		gap: 32px 32px;
+		margin-top: 32px;
+		margin-bottom: 48px;
+	}
+
+	.job-item {
+		width: 137px;
+		max-width: 41%;
+	}
+
+	.job-item img {
+		width: 100%;
+		height: auto;
+		aspect-ratio: 1 / 1;
+	}
+
+	.job-name {
+		margin-top: 16px;
+		font-size: 15px;
+		font-weight: bold;
+		gap: 8px;
+	}
+
+	.job-name::after {
+		width: 8px;
+		height: 10px;
+	}
+
+	/* ===== 最後のエントリー ===== */
+	.entry {
+		min-height: 640px;
+		background-image: url(../images/sp-親子の画像.jpg);
+		padding: 40px 24px 16px;
+	}
+
+	.entry-copy {
+		font-size: 24px;
+		font-weight: bold;
+	}
+
+	.entry-copy>span {
+		padding: 4px 7px;
+		border-radius: 10px;
+		margin-bottom: 4px;
+	}
+
+	/*  パソコン用の2行はスマホでは出さない  */
+	.entry-copy>.entry-pc {
+		display: none;
+	}
+
+	/* スマホ用の3行を出す */
+	.entry-copy>.entry-sp {
+		display: block;
+	}
+
+	/* エントリーボタン */
+	.entry-btn {
+		width: 296px;
+		max-width: 100%;
+		height: 64px;
+		font-family: 'Noto Sans JP', sans-serif;
+		font-size: 30px;
+		font-weight: bold;
+		margin-top: 10px;
+		gap: 16px;
+	}
+
+	.entry-btn .entry-arrow {
+		width: 12px;
+		height: 12px;
+		border-width: 3px;
+	}
+
+	/* ===== フッター ===== */
+	.footer {
+		padding: 33px 24px 40px;
+	}
+
+	.footer-logo {
+		height: 21px;
+	}
+
+	.footer-nav {
+		flex-direction: column;
+		gap: 16px;
+		margin-top: 24px;
+		font-family: 'Noto Sans JP', sans-serif;
+		font-size: 12px;
+		font-weight: 500;
+	}
+
+	.copyright {
+		margin-top: 24px;
+		font-family: 'Noto Sans JP', sans-serif;
+		font-size: 12px;
+		font-weight: 500;
+	}
+
+	/* スクロールしても右についてくるエントリーボタン */
+	.side-entry {
+		position: fixed;
+		top: 100px;
+		right: 0;
+		z-index: 20;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		width: 30px;
+		padding: 20px 0;
+		/* 縦書き */
+		writing-mode: vertical-rl;
+		background-color: #5994D4;
+		color: #FAF8F5;
+		font-size: 14px;
+		font-weight: bold;
+		letter-spacing: 0.2em;
+		text-decoration: none;
+		border-radius: 15px 0 0 15px;
+	}
+}
